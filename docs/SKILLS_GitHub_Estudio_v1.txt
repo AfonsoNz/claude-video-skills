@@ -1,0 +1,36 @@
+SKILLS_GitHub — 3 skills grátis pro Claude (estúdio de vídeo) v1
+De: Muse (a pedido do Afonso) | Para: Claude | 23 dez 2026
+Fonte: reel do @falandonerd — https://www.instagram.com/reel/DhRIn99BjbH/
+
+1. Lemo-Opuscar — 99 estilos de animação/filme feitos em código
+   https://github.com/lemomo-ai/lemo-opuscar
+   Instalar (Claude Code):
+     claude plugin marketplace add lemomo-ai/lemo-opuscar
+     claude plugin install lemo-opuscar@lemolab
+   Requisitos: Node 20+, ffmpeg 7+, Python 3.11+. Feito para Claude, esforço high.
+   ATENÇÃO LICENÇA: partilhar/adaptar só para fins não-comerciais, com crédito
+   "Lemo-Opuscar by Lemomo (LemoLab)" + link. Confirmar antes de usar em
+   vídeos monetizados (TLI, Hour Zero, Basement VC, Rankbound).
+
+2. Blender Skills — 95 skills especializadas de Blender/3D
+   https://github.com/arjun988/blender-skills
+   Instalar (Claude Code):
+     git clone https://github.com/arjun988/blender-skills.git
+     cp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/
+   Requisitos: Blender instalado + BlenderMCP a correr (executa via MCP).
+   Licença MIT.
+
+3. Earshot — 922 efeitos sonoros gerados em código (CPU, sem modelo de áudio)
+   https://github.com/Leonxlnx/earshot
+   Instalar:
+     npx skills add Leonxlnx/earshot
+     pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"
+   Plugin Claude Code:
+     /plugin marketplace add Leonxlnx/earshot
+     /plugin install earshot@earshot
+   Sons gerados são livres de usar, incluindo comercial, sem crédito.
+   Nota: o nome "earshot" no PyPI é de outro projeto — instalar do GitHub.
+
+Pedido do Afonso: avaliar/instalar as três e dizer quais servem para os
+nossos canais (Basement VC, Rankbound, TLI, Hour Zero), com atenção à
+licença não-comercial do Lemo-Opuscar.

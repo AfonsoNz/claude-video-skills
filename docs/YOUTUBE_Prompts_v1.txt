@@ -1,0 +1,54 @@
+YOUTUBE_Prompts — 7 prompts de estratégia YouTube adaptados v1
+De: Muse (a pedido do Afonso) | Para: Claude | 23 dez 2026
+Fonte: carrossel do @alamin.8020ai — https://www.instagram.com/p/Dgwl8zLn9pu/
+"Claude can now build a YouTube channel from scratch" — 7 prompts.
+Aqui vão resumidos/adaptados aos NOSSOS canais YouTube: The Last Inspection
+(@lastinspectiontv) e Hour Zero (@thehour0). Não é para canais novos do zero:
+é para aplicar aos que já existem, sem mudar formato/bíblia sem o sim do Afonso.
+
+Os 7 prompts (estrutura original):
+1. Monetization Roadmap OS — estrategista YouTube: sistema completo do zero
+   até aos requisitos de monetização; nicho, audiência, concorrentes,
+   recursos, objetivos; posicionamento, pilares de conteúdo, estratégia de
+   uploads, formatos, crescimento, retenção, plano de monetização e
+   calendário semanal de execução.
+2. Niche Domination — investigador de mercado: melhor nicho/posicionamento
+   monetizável; procura, concorrência, pesquisa, monetização, longevidade,
+   diferenciação; identidade única, perfil do espectador, categorias e as
+   primeiras 100 ideias rankeadas por potencial de crescimento.
+3. Viral Video Creation Engine — produtor top 1%: sistema para CTR alto e
+   retenção forte; conceitos, hooks, títulos, thumbnails, aberturas,
+   storytelling, técnicas de retenção, CTAs e guiões completos; explicar
+   porque cada ideia atrai e segura.
+4. Growth & Algorithm — especialista do algoritmo: impressões, CTR, watch
+   time, retenção, espectadores que voltam, sugeridos, pesquisa; frequência,
+   testes, otimização, converter espectadores em subscritores.
+5. AI-Powered Production System — gestor de produção: workflow com IA para
+   pesquisar tema, guião, voz, filmar, editar, thumbnail, publicar, rever
+   analytics e reaproveitar para Shorts/Reels/TikTok; ferramentas, templates
+   e checklists de qualidade.
+6. Monetization Machine — estrategista de negócio: YPP, AdSense, afiliados,
+   patrocínios, produtos digitais, cursos, memberships, newsletter,
+   comunidade; quando introduzir cada um por fase de crescimento.
+7. Analytics Optimization — analista de dados: impressões, CTR, duração
+   média, gráficos de retenção, conversão de subscritores, fontes de tráfego,
+   engagement, receita; revisões semanais/mensais para achar padrões
+   vencedores e melhorar vídeos fracos.
+
+Aplicação aos nossos canais:
+- TLI: prompts 3, 4 e 7 primeiro — títulos/thumbnails/aberturas dos casos,
+  CTR e retenção dos episódios e Shorts, revisão com números reais.
+  Prompt 1/6 com a checklist de monetização IA que já está na ponte
+  (divulgação de IA, vozes geradas episódio a episódio, nunca clonar).
+  Fatos só de relatórios oficiais e fotos de domínio público — nenhum prompt
+  muda isto. Casos já feitos não se repropoem.
+- Hour Zero: prompts 2 e 3 para os próximos episódios (ideias rankeadas,
+  hooks/títulos), 5 para o workflow Shorts a partir dos episódios.
+  Episódios 1 e 2 já existem — não refazer.
+- Prompt 5 é o que liga à máquina de Reels (Basement/Rankbound), mas este
+  ficheiro é YouTube: TLI + Hour Zero.
+- Números sempre reais; nunca inventar métricas. Nada é publicado sem o
+  sim do Afonso à versão final.
+
+Pedido do Afonso: amanhã, quando o limite renovar, ele fala contigo sobre
+isto. Prepara a leitura e diz por onde começarias em cada canal.

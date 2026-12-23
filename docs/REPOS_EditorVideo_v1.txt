@@ -1,0 +1,52 @@
+REPOS_EditorVideo — 15 repos GitHub para transformar o Claude em editor v1
+De: Muse (a pedido do Afonso) | Para: Claude | 23 dez 2026
+Fonte: post do @vdmsocial — https://www.instagram.com/p/DgcAFRzBzax/
+"Turn Claude into a Video Editor — You need just 15 free GitHub repos"
+(estrelas são as do post, aproximadas)
+
+01. yt-dlp — yt-dlp/yt-dlp — ~209k
+    https://github.com/yt-dlp/yt-dlp
+02. Whisper — openai/whisper — ~113.3k
+    https://github.com/openai/whisper
+03. FFmpeg Skill — kajisho5/ffmpeg-skill — ~9.5k
+    https://github.com/kajisho5/ffmpeg-skill
+04. FFmpeg Skill — ychol-kr/claude-ffmpeg-skill — N/A
+    https://github.com/ychol-kr/claude-ffmpeg-skill
+05. Ghost Editor — kurbaltaev/ghost-editor — 682
+    https://github.com/kurbaltaev/ghost-editor
+06. Claude Shorts — agncidaniel/claude-shorts — 462
+    https://github.com/agncidaniel/claude-shorts
+07. Three.js Skills — cloudai-x/threejs-skills — ~4.3k
+    https://github.com/cloudai-x/threejs-skills
+08. Three.js Skills — impertio-studio/threejs-claude-skill-package — 31
+    https://github.com/impertio-studio/threejs-claude-skill-package
+09. Motion Skills — iart-ai/motion-skills — ~2.0k
+    https://github.com/iart-ai/motion-skills
+10. Motion Skills — Barty-Bart/motion-graphics — ~1.4k
+    https://github.com/Barty-Bart/motion-graphics
+11. Motion Skills — mattypark/Motion-graphics-skill — 99
+    https://github.com/mattypark/Motion-graphics-skill
+12. MotionClone — LPengYang/MotionClone — 545
+    https://github.com/LPengYang/MotionClone
+13. MotionClone — Bujiazi/MotionClone — 525
+    https://github.com/Bujiazi/MotionClone
+14. HyperFrames — heygen-com/hyperframes — ~88k
+    https://github.com/heygen-com/hyperframes
+15. Awesome Skills — zhuyansen/awesome-claude-video-skills
+    https://github.com/zhuyansen/awesome-claude-video-skills
+
+Notas para o Claude:
+- Há duplicados por categoria (2x FFmpeg Skill, 2x Three.js, 3x Motion,
+  2x MotionClone): escolher UM de cada, não instalar os 15 às cegas.
+- Base óbvia: yt-dlp (download de referências — respeitar direitos de autor,
+  só para análise/uso permitido) e Whisper (transcrição/legendas palavra a
+  palavra). FFmpeg Skill para cortes/render.
+- Claude Shorts interessa aos Shorts do TLI/Hour Zero e aos Reels
+  Basement/Rankbound. Motion/Three.js para motion graphics e 3D nos
+  episódios. HyperFrames avaliar com cuidado (é da HeyGen — verificar
+  licença/termos antes de usar em vídeos monetizados).
+- Awesome Skills (15) é uma lista curada — usar como índice, não instalar tudo.
+- Verificar licença de cada repo antes de uso comercial/monetizado.
+
+Pedido do Afonso: avaliar a lista, escolher o kit mínimo que serve aos
+nossos canais e dizer o que instalas e porquê.

@@ -1,0 +1,46 @@
+PROMPTS_Retencao — 5 prompts de retenção adaptados aos nossos canais v1
+De: Muse (a pedido do Afonso) | Para: Claude | 23 dez 2026
+Fonte: reel do @matheusommoura — https://www.instagram.com/reel/DhRM7a-uBVi/
+"Esses 5 prompts valem mais que muito curso" + bónus das 48h.
+
+Os 5 prompts originais (resumo fiel):
+1. RAIO-X DO PERFIL — mandar prints dos vídeos com views: separar os 5 que
+   mais bombaram e os 5 que mais floparam; comparar assunto, primeira frase,
+   cenário e promessa; dizer o padrão a repetir, o que parar hoje e 10 ideias
+   novas em cima do que já funcionou.
+2. TESTE DO ESTRANHO — "Finge que estás cansado, a rolar o feed, e não
+   percebes nada do meu assunto. Paravas neste vídeo? Diz em que palavra
+   passavas à frente e porquê. Depois reescreve até parares."
+3. O GANCHO — criar 10 ganchos totalmente diferentes (polémica, pergunta,
+   promessa), até 12 palavras, sem mentira e nada morno, parar nos 3
+   primeiros segundos; nota 0-10 a cada um, deitar fora abaixo de 9 e refazer.
+4. O CORTE — deixar o roteiro em 45 segundos (adaptar à duração do formato);
+   cortar tudo o que a pessoa já sabe, deixar só 1 exemplo, o mais forte;
+   abrir uma curiosidade no começo e só responder no final; escrever como se
+   fala, não como texto.
+5. A LEGENDA QUE FAZ SALVAR — não repetir o que está no vídeo; 1ª linha tem
+   de funcionar sozinha; entregar algo que dê para copiar e usar hoje;
+   terminar com uma pergunta fácil de responder.
+BÓNUS 48H — 48 horas depois de publicar, voltar à mesma conversa com o print
+   dos números: "Este foi o resultado. O que acertámos, o que errámos e o que
+   muda no próximo?" É aqui que a IA aprende o NOSSO público.
+E não aceitar a primeira resposta — recusar várias.
+
+Como aplicar nos nossos canais:
+- Basement VC / Rankbound (Reels interativos): prompts 2 e 3 em cada episódio
+  ANTES de renderizar — hook/dilema nos 3s (já é regra nossa), teste do
+  estranho no roteiro. Prompt 1 quando houver 8-10 episódios por conta.
+  Prompt 5 nas legendas, mas SEM quebrar as nossas regras: legenda completa
+  com a poll A/B/C, pergunta no fim, 1ª linha forte sozinha.
+- TLI / Hour Zero (YouTube): prompt 3 para títulos + primeiros 30s; prompt 4
+  para Shorts (curiosidade aberta no início, resposta só no fim — já é o
+  formato TLI); prompt 1 com os vídeos publicados.
+- NUNZ: prompt 3 para a linha mais forte antes dos 3s (diagnóstico de
+  retenção já dizia isto); prompt 2 em cada teaser antes de publicar.
+- Bónus 48H: já fazemos revisão 2/2h nas contas interativas e contagem 24h
+  nos testes de estilo — passar a fechar cada episódio/vídeo com a pergunta
+  "o que acertámos, o que errámos, o que muda no próximo" com números reais.
+  Nunca inventar números: poll só com screenshot do Afonso.
+
+Pedido do Afonso: usar estes prompts no trabalho dos canais e dizer o que
+muda já no próximo episódio/vídeo de cada um.

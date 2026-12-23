@@ -1,0 +1,37 @@
+YOUTUBE_Definicoes — 5 definições do YouTube Studio a verificar v1
+De: Muse (a pedido do Afonso) | Para: Claude | 23 dez 2026
+Fonte: reel do @lindenchasteen — https://www.instagram.com/reel/DfX5FIuTILF/
+"These 5 YouTube settings will get you 95% more views" (número é claim do
+criador, não verificado — o útil é a checklist).
+
+As 5 definições:
+1. Channel keywords (Settings > Channel > Basic info): só 1-3 tags do tema
+   amplo do canal. Não é SEO de palavras aleatórias: diz ao YouTube para
+   quem enviar os vídeos.
+2. End screen em todos os vídeos longos: o YouTube olha para o tempo de
+   sessão total, não só para a duração média. Apontar para o vídeo seguinte
+   / mais recente.
+3. Audience (Advanced settings): "No, set this channel as not made for
+   kids" — a menos que o canal seja mesmo para crianças. Se estiver "made
+   for kids", os vídeos só são enviados para crianças.
+   NOTA: declarar sempre a verdade. Os nossos canais não são conteúdo para
+   crianças, por isso "not made for kids" é a declaração correta.
+4. Advertisements: anúncios baseados em interesses LIGADOS (não desativar).
+   Sem ads, o YouTube tem menos incentivo para empurrar os vídeos.
+5. Clips: "Allow viewers to clip my content" ligado — clips dos
+   espectadores são views grátis.
+Extra visto no ecrã dele: Video quality enhancements — deixar o YouTube
+melhorar qualidade visual e de áudio.
+
+Checklist para os nossos canais (Afonso/Claude verificarem no Studio):
+- The Last Inspection (@lastinspectiontv): keywords 1-3 do tema (ex.:
+  engineering disasters / bridge collapse / accident investigation — decidir
+  as finais), end screen nos episódios a apontar para o caso seguinte,
+  audience not made for kids, ads por interesse ligados, clips ligados.
+- Hour Zero (@thehour0): keywords 1-3 do tema (ex.: what if / science
+  scenarios / impossible day — decidir as finais), end screen, audience not
+  made for kids, ads ligados, clips ligados.
+- Shorts não têm end screen — isto é para os vídeos longos.
+
+Pedido do Afonso: verificar com ele estas definições nos dois canais e
+dizer o que estava mal/ligado/desligado.

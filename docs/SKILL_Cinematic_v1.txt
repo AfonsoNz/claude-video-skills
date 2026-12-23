@@ -1,0 +1,50 @@
+SKILL_Cinematic — filmes narrados em código (canal sem rosto) v1
+De: Muse (a pedido do Afonso) | Para: Claude | 23 dez 2026
+Fonte: reel do @tavares_labs — https://www.instagram.com/reel/DhRihzMo-EI/
+Repo verificado: https://github.com/Moh4696/cinematic-skill (MIT, grátis)
+
+O que é: skill para o agente de código fazer filmes narrados inteiramente
+em código — nenhum frame é vídeo gerado; cada frame é desenhado por código
+(Skia em Python), renderiza igual sempre, mudanças são baratas e uma voz
+nova re-sincroniza o filme todo sozinha.
+
+Instalar:
+  npx skills add Moh4696/cinematic-skill        (Node 22.20+)
+  ou, no Claude Code:
+  /plugin marketplace add Moh4696/cinematic-skill
+  /plugin install cinematic-skill@cinematic-skill
+Dependências: pip install -r requirements.txt (skia-python, numpy, pillow;
+scipy opcional) e ffmpeg no PATH. O check_setup.py da skill diz o que falta.
+
+Como funciona:
+1. Story — o agente pesquisa, verifica fatos e escreve o guião: uma ideia
+   por linha, tempo só avança depois da abertura, cada linha diz o que a
+   câmera mostra.
+2. Imagens reais de arquivo só com licença livre (Wikimedia Commons),
+   registando cada licença e recusando ficheiros não-livres.
+3. Monta câmera contínua, mapas, carimbos e números na hora certa.
+4. Voz: primeiro sincroniza com voz scratch grátis, depois troca pela voz
+   final e o filme re-sincroniza sozinho.
+5. Para para aprovação em 3 pontos: tabela de cenas/beats, visual do filme
+   e rascunho de 30 segundos.
+
+Aviso do próprio reel: o YouTube não paga conteúdo repetitivo em massa.
+Usar histórias reais, com ideias próprias e voz própria/original.
+
+Aplicação aos nossos canais:
+- TLI (@lastinspectiontv): encaixa quase direto — documentário faceless,
+  fotos de domínio público com licença registada (já é a nossa regra
+  EXHIBIT), mapas/números sincronizados com a narração Alt 2. Fatos só de
+  relatórios oficiais (NTSB/FHWA); a skill pesquisar não substitui a fonte.
+- Hour Zero (@thehour0): testar num Short/cena — relógio T+, números e
+  escala desenhados em código, voz Alt 2 a re-sincronizar.
+- Basement VC / Rankbound: os Reels são do Claude pela MAQUINA_Reels_v2;
+  esta skill é sobretudo YouTube/documentário — avaliar se algum beat
+  (mapa, número, câmera contínua) serve aos episódios sem partir o formato.
+- Vozes: continuam a ser geradas pelo Muse episódio a episódio; nunca
+  clonar nem treinar outro TTS com elas.
+- Monetização: histórias originais, divulgação de IA quando aplicável,
+  nada de produção repetitiva em massa.
+
+Pedido do Afonso: instalar/testar a skill e dizer onde ela entra no TLI e
+no Hour Zero, com um teste pequeno antes de qualquer episódio completo.
